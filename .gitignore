@@ -1,0 +1,7 @@
+backend/.env
+backend/venv/
+backend/__pycache__/
+frontend/node_modules/
+*.pyc
+.DS_Store
+*.egg-info
